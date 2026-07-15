@@ -1,0 +1,27 @@
+# Node Modules
+client/node_modules/
+server/node_modules/
+
+# Environment Variables
+server/.env
+client/.env
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build folders
+client/dist/
+client/build/
+
+# VS Code
+.vscode/
+
+# npm cache
+npm-debug.log*
+
+# Coverage
+coverage/
